@@ -1,0 +1,14 @@
+
+# local scripts
+to-webp.sh
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# env and logs
+.env
+*.log
