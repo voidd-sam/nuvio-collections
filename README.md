@@ -159,20 +159,21 @@ All assets are served via GitHub raw URLs. The base URL structure is:
 
 ### `streaming/`
 
-| Folder        | Landscape | Poster | GIF | URL Example                                                                                                           |
-| ------------- | --------- | ------ | --- | --------------------------------------------------------------------------------------------------------------------- |
-| `apple-tv`    | ✅        | —      | ✅  | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/apple-tv/apple-tv-landscape.webp`       |
-| `crunchyroll` | ✅        | —      | ✅  | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/crunchyroll/crunchyroll-landscape.gif`  |
-| `disney`      | ✅        | —      | ✅  | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/disney/disney-landscape.webp`           |
-| `hbo-max`     | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/hbo-max/hbo-max-landscape.gif`          |
-| `hulu`        | —         | —      | ✅  | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/hulu/hulu.gif`                          |
-| `jiohotstar`  | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/jiohotstar/jiohotstar-landscape.gif`    |
-| `netflix`     | ✅        | —      | ✅  | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/netflix/netflix-landscape.gif`          |
-| `paramount`   | —         | —      | ✅  | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/paramount/paramount.gif`                |
-| `prime-video` | ✅        | —      | ✅  | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/prime-video/prime-video-landscape.webp` |
-| `shudder`     | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/shudder/shudder-landscape.gif`          |
-| `sky`         | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/sky/sky-landscape.webp`                 |
-| `sonyliv`     | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/sonyliv/sonyliv-landscape.gif`          |
+| File           | Landscape | Poster | GIF | URL Example                                                                                      |
+| -------------- | --------- | ------ | --- | ------------------------------------------------------------------------------------------------ |
+| `amazon-prime` | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/amazon-prime.webp` |
+| `appletv`      | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/appletv.webp`      |
+| `crunchyroll`  | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/crunchyroll.webp`  |
+| `curiosity`    | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/curiosity.webp`    |
+| `discovery`    | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/discovery.webp`    |
+| `disney`       | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/disney.webp`       |
+| `hbo`          | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/hbo.webp`          |
+| `hulu`         | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/hulu.webp`         |
+| `jio-hotstar`  | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/jio-hotstar.webp`  |
+| `netflix`      | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/netflix.webp`      |
+| `paramount`    | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/paramount.webp`    |
+| `shudder`      | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/shudder.webp`      |
+| `starz`        | ✅        | —      | —   | `https://raw.githubusercontent.com/voidd-sam/Nuvio-collections/main/streaming/starz.webp`        |
 
 ### `studios/`
 
